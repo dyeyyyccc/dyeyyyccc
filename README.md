@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=140&section=header&text=John%20Carl%20Santos&fontSize=40&fontColor=ffffff&fontAlignY=55&desc=AI%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20Philippines%20%F0%9F%87%B5%F0%9F%87%AD&descAlignY=75&descSize=14&descColor=8b949e" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=140&section=header&text=John%20Carl%20Santos&fontSize=40&fontColor=ffffff&fontAlignY=55&desc=Aspiring%20Product%20Engineer%20%C2%B7%20Agents%20%26%20SDKs%20%C2%B7%20Philippines%20%F0%9F%87%B5%F0%9F%87%AD&descAlignY=75&descSize=14&descColor=8b949e" width="100%"/>
 </div>
 
 <br/>
@@ -19,14 +19,14 @@
 
 AI engineer at SOFI AI Tech Solutions and 4th-year CS student at PCU Bulacan, class of 2027.
 
-I build AI products end to end: agents, RAG and the evals that show they work. My rule is that a 200 is not proof. Every project below ends in a measured result, not "it runs".
+I build products end to end, with agents and SDKs inside: the app, the agent, the MCP server that puts it in your AI client, and the evals that show it works. My rule is that a 200 is not proof. Every project below ends in a measured result, not "it runs".
 
 ```ts
 const status = {
   location: "Philippines 🇵🇭",
-  building: "relaydesk — AI support for small businesses",
+  building: "Resumae — resume checks and a job tracker, inside your AI client",
   certs: ["Oracle GenAI", "AWS"],
-  openTo: "AI engineer / forward deployed engineer roles, 2027",
+  openTo: "product engineer / founding engineer roles, 2027",
 };
 ```
 
@@ -39,6 +39,18 @@ const status = {
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>📄 <a href="https://resumae.tech">Resumae</a></h3>
+      <p>Check your resume against a real job post, fix the gaps in the same workspace, and track every application. A tailoring agent picks your best resume and proposes edits you approve; nothing is rewritten silently. Use it from Claude, ChatGPT or Cursor over MCP, or forward a recruiter's email and the tracker updates itself.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white"/>
+      </p>
+      <sub>live at resumae.tech · remote MCP server with OAuth · evals flag facts the agent invented</sub>
+    </td>
+    <td width="50%" valign="top">
       <h3>🛎️ <a href="https://github.com/JohnCarl-30/relaydesk">relaydesk</a></h3>
       <p>AI customer support as a widget plus a staff inbox. It answers from the business's help center with citations, and when the help center has no answer it says so and opens a ticket. A co-pilot drafts the reply; a person sends it. One help center per business, self-serve setup, and an MCP server so agents can work the inbox.</p>
       <p>
@@ -50,19 +62,19 @@ const status = {
       </p>
       <sub>retrieval hit@3 55/60 · ticket precision 1.00 · Langfuse experiment gate on every PR</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>✍️ <a href="https://github.com/JohnCarl-30/auto-learn">auto-learn</a></h3>
       <p>Fix your sentence, and learn the word that fixed it. An ESL writing tool where the better word is withheld server-side until you open its card: the replacement text does not exist on the client until the teaching does. Now with a speaking partner.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white"/>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
         <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white"/>
       </p>
       <sub>pnpm monorepo · shared Zod contract · evals · Playwright e2e</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📉 <a href="https://github.com/JohnCarl-30/rag-eval-harness">rag-eval-harness</a></h3>
       <p>Your RAG got worse. Your tests stayed green. A regression gate for RAG pipelines: score a golden set, keep every run, and fail CI when retrieval or answers slip. A weaker retriever cut <b>context recall 0.880 → 0.740</b> and the gate exited 1.</p>
@@ -72,16 +84,6 @@ const status = {
         <img src="https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white"/>
       </p>
       <sub>on PyPI · keyless CI mode · baseline diff view</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✅ <a href="https://github.com/JohnCarl-30/closer">closer</a></h3>
-      <p>A post-ship agent. Paste a merged PR: it marks the Linear issue Done, emails whoever asked, then re-reads both apps. A 200 from Gmail is not enough; the message has to show up in sent mail. Ambiguous matches mean zero writes until a human picks.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Linear-5E6AD2?style=flat-square&logo=linear&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-      </p>
-      <sub>hackathon build · verifier re-reads every write · claims checked in CI</sub>
     </td>
   </tr>
 </table>
@@ -108,32 +110,35 @@ I fix bugs in the AI tools I build on. Merged pull requests, counted live:
 
 ## 🛠️ Tech Stack
 
-**AI**
+**Agents & SDKs**
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Vercel AI SDK](https://img.shields.io/badge/AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![RAG + evals](https://img.shields.io/badge/RAG_%2B_evals-1C3C3C?style=flat-square)
 ![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
-![RAGAS](https://img.shields.io/badge/RAGAS-1C3C3C?style=flat-square)
 
-**Languages & Frameworks**
+**Product**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+![PostHog](https://img.shields.io/badge/PostHog-000000?style=flat-square&logo=posthog&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 **Data & Infra**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
-![Temporal](https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
+![Inngest](https://img.shields.io/badge/Inngest-000000?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
