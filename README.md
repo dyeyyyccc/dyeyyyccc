@@ -51,7 +51,7 @@ const status = {
       <sub>live at resumae.tech · remote MCP server with OAuth · evals flag facts the agent invented</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🛎️ <a href="https://github.com/JohnCarl-30/relaydesk">relaydesk</a></h3>
+      <h3>🛎️ <a href="https://github.com/dyeyyyccc/relaydesk">relaydesk</a></h3>
       <p>AI customer support as a widget plus a staff inbox. It answers from the business's help center with citations, and when the help center has no answer it says so and opens a ticket. A co-pilot drafts the reply; a person sends it. One help center per business, self-serve setup, and an MCP server so agents can work the inbox.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
@@ -65,7 +65,7 @@ const status = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✍️ <a href="https://github.com/JohnCarl-30/auto-learn">auto-learn</a></h3>
+      <h3>✍️ <a href="https://github.com/dyeyyyccc/auto-learn">auto-learn</a></h3>
       <p>Fix your sentence, and learn the word that fixed it. An ESL writing tool where the better word is withheld server-side until you open its card: the replacement text does not exist on the client until the teaching does. Now with a speaking partner.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
@@ -76,7 +76,7 @@ const status = {
       <sub>pnpm monorepo · shared Zod contract · evals · Playwright e2e</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>📉 <a href="https://github.com/JohnCarl-30/rag-eval-harness">rag-eval-harness</a></h3>
+      <h3>📉 <a href="https://github.com/dyeyyyccc/rag-eval-harness">rag-eval-harness</a></h3>
       <p>Your RAG got worse. Your tests stayed green. A regression gate for RAG pipelines: score a golden set, keep every run, and fail CI when retrieval or answers slip. A weaker retriever cut <b>context recall 0.880 → 0.740</b> and the gate exited 1.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -98,11 +98,11 @@ I fix bugs in the AI tools I build on. Merged pull requests, counted live:
 
 | Project | What it is | Merged |
 | --- | --- | :---: |
-| [kyegomez/swarms](https://github.com/kyegomez/swarms/pulls?q=is%3Apr+author%3AJohnCarl-30+is%3Amerged) | Multi-agent orchestration framework | ![merged](https://img.shields.io/github/issues-search?query=repo%3Akyegomez%2Fswarms%20author%3AJohnCarl-30%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
-| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+author%3AJohnCarl-30+is%3Amerged) | Memory layer for AI agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3AAsymptote-Labs%2Fagent-beacon%20author%3AJohnCarl-30%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
-| [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use/pulls?q=is%3Apr+author%3AJohnCarl-30+is%3Amerged) | Full-stack framework for MCP servers, clients and agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3Amcp-use%2Fmcp-use%20author%3AJohnCarl-30%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
-| [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr+author%3AJohnCarl-30+is%3Amerged) | Versioned knowledge graphs for AI agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3Ahydra-db%2Fselfgraph%20author%3AJohnCarl-30%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
-| [traceroot-ai](https://github.com/pulls?q=is%3Apr+author%3AJohnCarl-30+org%3Atraceroot-ai+is%3Amerged) | Open-source observability and debugging for AI agents | ![merged](https://img.shields.io/github/issues-search?query=org%3Atraceroot-ai%20author%3AJohnCarl-30%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
+| [kyegomez/swarms](https://github.com/kyegomez/swarms/pulls?q=is%3Apr+author%3Adyeyyyccc+is%3Amerged) | Multi-agent orchestration framework | ![merged](https://img.shields.io/github/issues-search?query=repo%3Akyegomez%2Fswarms%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
+| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+author%3Adyeyyyccc+is%3Amerged) | Memory layer for AI agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3AAsymptote-Labs%2Fagent-beacon%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
+| [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use/pulls?q=is%3Apr+author%3Adyeyyyccc+is%3Amerged) | Full-stack framework for MCP servers, clients and agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3Amcp-use%2Fmcp-use%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
+| [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr+author%3Adyeyyyccc+is%3Amerged) | Versioned knowledge graphs for AI agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3Ahydra-db%2Fselfgraph%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
+| [traceroot-ai](https://github.com/pulls?q=is%3Apr+author%3Adyeyyyccc+org%3Atraceroot-ai+is%3Amerged) | Open-source observability and debugging for AI agents | ![merged](https://img.shields.io/github/issues-search?query=org%3Atraceroot-ai%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
 
 <br/>
 
@@ -149,7 +149,7 @@ I fix bugs in the AI tools I build on. Merged pull requests, counted live:
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JohnCarl-30&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="540" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dyeyyyccc&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="540" />
 </div>
 
 <br/>
