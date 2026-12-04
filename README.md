@@ -14,7 +14,7 @@
 
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=JohnCarl-30&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=dyeyyyccc&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
 AI engineer at SOFI AI Tech Solutions and 4th-year CS student at PCU Bulacan, class of 2027.
