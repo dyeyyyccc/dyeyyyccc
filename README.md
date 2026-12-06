@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=dyeyyyccc&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
-AI engineer at SOFI AI Tech Solutions and 4th-year CS student at PCU Bulacan, class of 2027.
+AI engineer Intern at SOFI AI Tech Solutions and 4th-year CS student at PCU Bulacan, class of 2027.
 
 I build products end to end, with agents and SDKs inside: the app, the agent, the MCP server that puts it in your AI client, and the evals that show it works. My rule is that a 200 is not proof. Every project below ends in a measured result, not "it runs".
 
