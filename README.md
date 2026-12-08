@@ -49,6 +49,7 @@ const status = {
         <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white"/>
       </p>
       <sub>live at resumae.tech · remote MCP server with OAuth · evals flag facts the agent invented</sub>
+      <sub>Live product. The source is private. A short write-up of the architecture, the MCP server, and the evals is coming.</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🛎️ <a href="https://github.com/dyeyyyccc/relaydesk">relaydesk</a></h3>
