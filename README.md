@@ -32,6 +32,9 @@ I fix bugs in the AI tools I build on. Merged pull requests, counted live:
 | [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use/pulls?q=is%3Apr+author%3Adyeyyyccc+is%3Amerged) | Full-stack framework for MCP servers, clients and agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3Amcp-use%2Fmcp-use%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
 | [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr+author%3Adyeyyyccc+is%3Amerged) | Versioned knowledge graphs for AI agents | ![merged](https://img.shields.io/github/issues-search?query=repo%3Ahydra-db%2Fselfgraph%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
 | [traceroot-ai](https://github.com/pulls?q=is%3Apr+author%3Adyeyyyccc+org%3Atraceroot-ai+is%3Amerged) | Open-source observability and debugging for AI agents | ![merged](https://img.shields.io/github/issues-search?query=org%3Atraceroot-ai%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
+| [monid-ai/monid](https://github.com/monid-ai/monid/pulls?q=is%3Apr+author%3Adyeyyyccc+is%3Amerged) | OpenRouter for agent tools | ![merged](https://img.shields.io/github/issues-search?query=repo%3Amonid-ai%2Fmonid%20author%3Adyeyyyccc%20is%3Apr%20is%3Amerged&label=merged&color=2ea44f) |
+
+Across all my work, public and private: 1,095 pull requests opened and 1,013 merged, as of December 16, 2026.
 
 ## Stack
 
